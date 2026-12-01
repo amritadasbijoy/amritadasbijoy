@@ -12,6 +12,7 @@ A free Chrome extension that fills the Indian visa application for Bangladesh mi
 #### 🛠️ More projects
 - **[SMS Bridge](https://github.com/amritadasbijoy/sms-bridge)**: read your Android phone's SMS on any computer, end-to-end encrypted (Kotlin/Compose, Ktor + PostgreSQL, Next.js)
 - **[CoreGlance](https://github.com/amritadasbijoy/CoreGlance)**: a lightweight menu bar system monitor for Mac (SwiftUI, Apple Silicon)
+- **[LastClipboard](https://github.com/lastclipboard/lastclipboard)**: a small, free clipboard history app for the Mac menu bar, with search, pins and plain-text paste ([website](https://lastclipboard.github.io/lastclipboard/)) (Swift, SwiftUI + AppKit)
 - **[polish-writer](https://github.com/amritadasbijoy/polish-writer)**: Grammarly-style proofreading and rewriting in every Mac app, using your own AI API key
 - **[homebrew-tap](https://github.com/amritadasbijoy/homebrew-tap)**: install my Mac apps with `brew install --cask`
 
